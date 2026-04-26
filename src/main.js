@@ -73,7 +73,7 @@ function equals() {
   let result;
   switch (operator) {
     case '+':
-      result = prev + curr;
+      result = prev - curr;
       break;
     case '-':
       result = prev - curr;
